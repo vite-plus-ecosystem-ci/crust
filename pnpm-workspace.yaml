@@ -6,8 +6,8 @@ packages:
 catalog:
   # The docs examples type-check against @crustjs/effect, so both must resolve one copy.
   effect: 4.1.7
-  vite: npm:@voidzero-dev/vite-plus-core@8.3.8001
-  vite-plus: 1.8.0
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5
+  vite-plus: 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5
 
 overrides:
   # Vite plugins resolve the same Vite+ core that `vp build`/`vp test` run on.
@@ -17,3 +17,19 @@ overrides:
 allowBuilds:
   esbuild: false
   workerd: false
+peerDependencyRules:
+  allowAny:
+    - vite
+  allowedVersions:
+    vite: "*"
+minimumReleaseAgeExclude:
+  - "@voidzero-dev/vite-plus-core@0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
+  - "@voidzero-dev/vite-plus-darwin-arm64@0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
+  - "@voidzero-dev/vite-plus-darwin-x64@0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
+  - "@voidzero-dev/vite-plus-linux-arm64-gnu@0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
+  - "@voidzero-dev/vite-plus-linux-arm64-musl@0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
+  - "@voidzero-dev/vite-plus-linux-x64-gnu@0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
+  - "@voidzero-dev/vite-plus-linux-x64-musl@0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
+  - "@voidzero-dev/vite-plus-win32-arm64-msvc@0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
+  - "@voidzero-dev/vite-plus-win32-x64-msvc@0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5"
+  - vite-plus@0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5
