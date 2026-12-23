@@ -76,7 +76,6 @@
 		"@types/validate-npm-package-name": "^4.0.2",
 		"crustjs": "workspace:*",
 		"publint": "^0.3.25",
-		"tsdown": "0.23.10",
 		"vite-plus": "catalog:"
 	},
 	"engines": {

@@ -15,8 +15,8 @@ catalog:
   # The docs examples type-check against @crustjs/effect, so both must resolve one copy.
   effect: 4.2.1
   typescript: ^7.1.2
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.4001
-  vite-plus: 1.11.1
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
+  vite-plus: 0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
   zod: ^4.6.7
 
 overrides:
@@ -27,3 +27,19 @@ overrides:
 allowBuilds:
   esbuild: false
   workerd: false
+peerDependencyRules:
+  allowAny:
+    - vite
+  allowedVersions:
+    vite: "*"
+minimumReleaseAgeExclude:
+  - vite-plus
+  - "@voidzero-dev/*"
+  - oxlint
+  - "@oxlint/*"
+  - tsrs
+  - "@tsrs/*"
+  - oxfmt
+  - "@oxfmt/*"
+  - vitest
+  - "@vitest/*"
